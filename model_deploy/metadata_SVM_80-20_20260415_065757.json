@@ -1,0 +1,32 @@
+{
+    "algoritma": "SVM",
+    "split": "80:20",
+    "akurasi_test": 0.8072,
+    "f1_score": 80.76,
+    "presisi": 80.81,
+    "recall": 80.72,
+    "best_params": {
+        "kernel": "rbf",
+        "gamma": "scale",
+        "C": 10
+    },
+    "fitur": [
+        "Age",
+        "Salt_Intake",
+        "Stress_Score",
+        "BP_History",
+        "Sleep_Duration",
+        "BMI",
+        "Medication",
+        "Family_History",
+        "Exercise_Level",
+        "Smoking_Status"
+    ],
+    "kelas_target": {
+        "0": "Rendah",
+        "1": "Sedang",
+        "2": "Tinggi"
+    },
+    "timestamp": "20260415_065757",
+    "keterangan": "Model SVM untuk split 80:20 \u2014 siap deploy"
+}

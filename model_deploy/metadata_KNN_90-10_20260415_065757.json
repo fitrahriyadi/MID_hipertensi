@@ -1,0 +1,32 @@
+{
+    "algoritma": "KNN",
+    "split": "90:10",
+    "akurasi_test": 0.8462,
+    "f1_score": 84.54,
+    "presisi": 84.89,
+    "recall": 84.62,
+    "best_params": {
+        "metric": "euclidean",
+        "n_neighbors": 9,
+        "weights": "distance"
+    },
+    "fitur": [
+        "Age",
+        "Salt_Intake",
+        "Stress_Score",
+        "BP_History",
+        "Sleep_Duration",
+        "BMI",
+        "Medication",
+        "Family_History",
+        "Exercise_Level",
+        "Smoking_Status"
+    ],
+    "kelas_target": {
+        "0": "Rendah",
+        "1": "Sedang",
+        "2": "Tinggi"
+    },
+    "timestamp": "20260415_065757",
+    "keterangan": "Model KNN untuk split 90:10 \u2014 siap deploy"
+}
