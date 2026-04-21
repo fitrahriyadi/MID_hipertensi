@@ -5,11 +5,7 @@
 🔗 **Link Deploy (Streamlit Cloud):**
 (https://hipertensi-fitrahriyadi-e1e123032.streamlit.app/)
 
-## 📌 Tujuan Penelitian
 
-Menganalisis dan membandingkan kinerja beberapa algoritma Machine Learning dalam klasifikasi risiko hipertensi menggunakan data kesehatan pasien.
-
----
 
 ## 🤖 Algoritma yang Digunakan
 
@@ -38,7 +34,7 @@ Aplikasi menggunakan fitur berikut:
 
 ---
 
-## 📁 Struktur Folder
+## 📁 Struktur Folder Aplikasi
 
 ```
 hipertensi-app/
@@ -55,25 +51,7 @@ hipertensi-app/
 
 ---
 
-## ⚙️ Cara Menjalankan Secara Lokal
 
-1. Clone repository:
-
-```
-git clone https://github.com/username/hipertensi-streamlit.git
-```
-
-2. Install dependencies:
-
-```
-pip install -r requirements.txt
-```
-
-3. Jalankan aplikasi:
-
-```
-streamlit run app.py
-```
 
 ---
 
@@ -93,15 +71,4 @@ streamlit run app.py
 * Prediksi risiko hipertensi (Rendah, Sedang, Tinggi)
 * Informasi performa model
 
----
 
-## 👨‍💻 Pengembang
-
-Nama: (Isi Nama Kamu)
-Universitas: Universitas Halu Oleo
-
----
-
-## 📌 Catatan
-
-Aplikasi ini dibuat untuk keperluan penelitian dan edukasi, bukan untuk diagnosis medis resmi.
